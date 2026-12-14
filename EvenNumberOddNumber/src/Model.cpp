@@ -50,7 +50,12 @@ Math::Matrix Model::forward(const Math::Matrix &x) const {
     return prediction;
 }
 
-void Model::train(const Math::Matrix& x, const Math::Matrix& y) {
+void Model::train(
+    const Math::Matrix& x,
+    const Math::Matrix& y,
+    Math::Scalar learningRate,
+    std::size_t epochs
+) {
     
 }
 

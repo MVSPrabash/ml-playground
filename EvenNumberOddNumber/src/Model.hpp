@@ -27,7 +27,12 @@ public:
 
     [[nodiscard]] Math::Matrix forward(const Math::Matrix& x) const;
 
-    void train(const Math::Matrix& x, const Math::Matrix& y);
+    void train(
+        const Math::Matrix& x,
+        const Math::Matrix& y,
+        Math::Scalar learningRate,
+        std::size_t epochs
+    );
     
 private:
     std::size_t inputSize_;
