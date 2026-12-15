@@ -1,0 +1,85 @@
+Experiment #1 :  Single Neuron
+2 -> 1
+epoch: 50
+batch size: 32
+train time: 41s (Quite mode, not plugged in)
+train time: 11s (Performance mode, plugged in)
+train accuracy: 40.8%
+test accuracy: 39.8
+
+
+
+Experiment #2 :  Add a hidden layer
+2 -> 2 (sigmoid) -> 1
+epoch: 50
+batch size: 32
+total run time: 38.8s (Quiet Mode, not plugged in)
+total run time: 11.9s (Performance Mode, plugged in)
+train accuracy: 69.85% and increasing 
+test accuracy: 70.5%
+
+interestingly second run in perf mode was no good too
+train acc: 61%
+test acc: 63%
+
+
+
+Experiment #3 :  Increase epochs to 100
+2 -> 2 (sigmoid) -> 1
+epoch: 100
+batch size: 32
+total run time: 18s (Performance mode, plugged in)
+train accuracy: 75.02%
+test accuracy: 74.1%
+
+
+
+Experiment #4 :  4 Neurons in Hidden layer
+2 -> 4 (sigmoid) -> 1
+epoch: 100
+batch size: 32
+total run time: 18s (Performance mode, plugged in)
+train accuracy: 82.20% and increasing
+test accuracy: 83.3%
+
+
+
+Experiment #5 :  Increase epochs to 200
+2 -> 4 (sigmoid) -> 1
+epoch: 200
+batch size: 32
+
+Run #1
+total run time: 32.01s (Performance mode, plugged in)
+train accuracy: 75.35%
+test accuracy: 74.5%
+
+Run #2
+total run time: 32.1s (perf)
+train accuracy: 75.15%
+test accuracy: 74.1%
+
+Run #3 :  Decreased epoch to 100 - Strange results
+epoch: 100
+total run time: 19s (perf)
+train accuracy: 84.72%
+test accuracy: 85.5%
+
+Run #4 :  Rerun previous config (exp5run3) again
+runtime: 18s (perf)
+train acc: 75.08%
+test acc: 73.9%
+
+Run #5 :  Rerun exp5run3 - even strange
+runtime: 18s (perf)
+train acc: 91.33%
+test acc: 91.7%
+
+Run #6 : Rerun exp5run3 
+runtime: 18.5s (perf)
+train acc: 90.20%
+test acc: 90.1%
+
+Observations from Exp#5:
+The rate at which the accuracy change isn't same across experiments
+sometimes its stuck at 70s, other times it steadily raise to 80s and even 90s
